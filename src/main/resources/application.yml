@@ -1,0 +1,8 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: TichHopAI_Spring
+  ai:
+    openai:
+      api-key: ${GEMINI_KEY}
